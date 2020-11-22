@@ -13,5 +13,7 @@ Welcome to Lou's wiki!
     - Sonreír 
     - Comer churros con chocolate calentito 
         - Que el chocolate sea espeso 
+
+Échale un vistazo al [Content](Content) para sonreír 
         
 
