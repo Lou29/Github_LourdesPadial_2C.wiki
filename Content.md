@@ -5,10 +5,10 @@
 > "Life is what happens while you are busy making other plans." — John Lennon 
 
 
-| **Significado  **  | **Símbolo  **       | 
+| Significado  | Símbolo         | 
 | ------------- |:-------------:|
 | Calma    | ![Calma](https://github.com/Lou29/Github_LourdesPadial_2C/blob/main/Wiki%20Content/Calma.jpg) | 
-| Paz   | ![Calma](https://github.com/Lou29/Github_LourdesPadial_2C/blob/main/Wiki%20Content/Calma.jpg) | 
+| Paz   | ![Paz](https://github.com/Lou29/Github_LourdesPadial_2C/blob/main/Wiki%20Content/Paz.jpg) | 
 
 
 [Volver a la página inicial](Home)
