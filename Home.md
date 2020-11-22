@@ -7,7 +7,7 @@ Welcome to Lou's wiki!
 
 *Filosofía Quokka*
 
-> Comer, sonreír y ser feliz.  — Anónimo 
+> Comer, sonreír y ser feliz. 
 
 - Para ser feliz
     - Sonreír 
