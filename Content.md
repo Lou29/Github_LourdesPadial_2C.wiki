@@ -7,7 +7,7 @@
 
 | Significado    | Símbolo         | 
 | ------------- |:-------------:|
-| Paz    | ![Loto](https://hips.hearstapps.com/hmg-prod.s3.amazonaws.com/images/gettyimages-182880589-1493334765.jpg) | 
+| Calma    | ![Calma](https://github.com/Lou29/Github_LourdesPadial_2C/blob/main/Wiki%20Content/Calma.jpg) | 
 | col 2 is      | centered      |  
 | zebra stripes | are neat      |   
 
