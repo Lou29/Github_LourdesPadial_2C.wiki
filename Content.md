@@ -2,4 +2,4 @@
 
 Hola
 
-[Volver a la página inicial]{Home}
+[Volver a la página inicial](Home)
