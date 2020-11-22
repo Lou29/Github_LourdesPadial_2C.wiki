@@ -7,7 +7,7 @@
 
 
 
-##LOVE
+## LOVE
 | Significado  | Símbolo         | 
 | ------------- |:-------------:|
 | Calma    | ![Calma](https://github.com/Lou29/Github_LourdesPadial_2C/blob/main/Wiki%20Content/Calma.jpg) | 
